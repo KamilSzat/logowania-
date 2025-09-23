@@ -14,14 +14,15 @@ body {
 
 h1 {
     margin-bottom: 20px;
+    font-weight: normal;
 }
 
 .login-box {
     width: 320px;
-    padding: 20px;
+    padding: 20px 30px;
     background: white;
     border-radius: 12px;
-    box-shadow: 0 4px 12px rgb(0, 0, 0, 0.1);
+    box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
     display: flex;
     flex-direction: column;
     margin-bottom: 25px;
@@ -29,39 +30,54 @@ h1 {
 
 .login-box h2 {
     margin-bottom: 20px;
+    font-weight: bold;
     text-align: center;
 }
 
-.login-box input {
+
+.wp h2 {
+    color: #e60000;
+}
+
+.wp h3 {
+    margin-top: -10px;
+    margin-bottom: 20px;
+    font-weight: normal;
+    color: black;
+    text-align: center;
+}
+
+.wp input {
     padding: 10px;
     margin: 8px 0;
     border: 1px solid #ccc;
     border-radius: 6px;
 }
 
-.login-box button {
+.wp button {
     padding: 10px;
     margin-top: 12px;
-    background: #0078ff;
+    background: #e60000;
     color: white;
     border: none;
     border-radius: 6px;
     cursor: pointer;
     font-weight: bold;
+    transition: background-color 0.3s ease;
 }
 
-.login-box button:hover {
-    background: #005ecc;
+.wp button:hover {
+    background: #b30000;
 }
 
-.options {
+.wp .options {
     margin-top: 10px;
     text-align: center;
     font-size: 0.9rem;
     color: gray;
 }
 
-.opcje {
+.wp .opcje {
     margin-top: 10px;
     text-align: center;
     font-size: 0.9rem;
@@ -69,25 +85,214 @@ h1 {
     cursor: pointer;
 }
 
-.opcje2 {
+.wp .opcje.clickable:hover {
+    text-decoration: underline;
+    color: #b30000;
+}
+
+
+.onet h2 {
+    color: #f2b600;
+    font-weight: bold;
+}
+
+.onet input {
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.onet .opcje {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: gray;
+    cursor: pointer;
+}
+
+.onet .opcje.clickable:hover {
+    text-decoration: underline;
+}
+
+.onet button {
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 12px;
+    transition: background-color 0.3s ease;
+    border: none;
+}
+.heading-onet {
+    text-align: center;
+    margin-bottom: 5px;
+    font-size: 0.99rem;
+    font-weight: bold;
+    color: black;
+}
+
+.subheading {
+    text-align: center;
+    margin-top: 0;
+    font-size: 0.89rem;
+    color: black;
+}
+.forgot-password {
+    text-align: right;
+    margin: 4px 0 4px 0;
+    font-size: 0.85rem;
+    color: gray;
+    cursor: pointer;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.onet button:not(.register) {
+    background-color: #f2b600;
+    color: black;
+}
+.field-group {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-bottom: 10px;
+}
+
+.forgot-password {
+    font-size: 0.85rem;
+    color: gray;
+    cursor: pointer;
+    margin-bottom: 4px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.onet button:not(.register):hover {
+    background-color: #d1a800;
+}
+
+
+.onet button.register {
+    margin-top: 10px;
+    background-color: transparent;
+    color: black;
+    border: 1.5px solid rgba(0, 0, 0, 0.2);
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+.onet button.register:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.onet .options {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: gray;
+    text-align: center;
+}
+.przycisk{
+    font-size:0.98rem;
+    font-weight: bold;
+}
+.onet .opcje2 {
     margin-top: 10px;
     text-align: center;
     font-size: 0.9rem;
     color: gray;
+}
+.divider-text {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 16px 0;
+    font-size: 0.9rem;
+    color: gray;
     font-weight: bold;
 }
-.zaloguj{
-    color: black;
-}
 
-.wp h2 {
-    color: #e60000;
-}
-
-.onet h2 {
-    color: #f2b600;
+.divider-text::before,
+.divider-text::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ccc;
+    margin: 0 10px;
 }
 
 .gmail h2 {
     color: #4285f4;
+    font-weight: bold;
+}
+
+.gmail input {
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.gmail .opcje {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: gray;
+    cursor: pointer;
+}
+
+.gmail .opcje.clickable:hover {
+    text-decoration: underline;
+}
+
+.gmail button {
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 12px;
+    transition: background-color 0.3s ease;
+    border: none;
+    background-color: #4285f4;
+    color: white;
+}
+
+.gmail button:hover {
+    background-color: #3066d1;
+}
+
+.gmail .create-account {
+    margin-top: 10px;
+    background-color: transparent;
+    color: #4285f4;
+    border: 1.5px solid rgba(66, 133, 244, 0.6);
+    border-radius: 20px;
+    padding: 8px 16px;
+    font-weight: 600;
+}
+
+.gmail .create-account:hover {
+    background-color: rgba(66, 133, 244, 0.1);
+}
+
+
+.clickable {
+    cursor: pointer;
+}
+footer {
+    margin-top: 200px;
+    font-size: 11px;
+    color: #666;
+    text-align: center;
+}
+.pincer{
+    margin: -5px;
+}
+
+footer a {
+    color: #005ecc;
+    text-decoration: none;
+    margin: 0 4px;
 }
