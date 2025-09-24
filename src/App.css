@@ -91,7 +91,8 @@ h1 {
 }
 
 
-.onet h2 {
+/* użyj tego */
+.onet h2:not(.heading-onet) {
     color: #f2b600;
     font-weight: bold;
 }
@@ -139,10 +140,11 @@ h1 {
 }
 .forgot-password {
     text-align: right;
-    margin: 4px 0 4px 0;
     font-size: 0.85rem;
     color: gray;
     cursor: pointer;
+    margin: 0 0 5px 0; /* góra-prawo-dół-lewo */
+    padding: 0;
 }
 
 .forgot-password:hover {
@@ -157,7 +159,7 @@ h1 {
     display: flex;
     flex-direction: column;
     align-items: flex-end;
-    margin-bottom: 10px;
+    margin-bottom: 0px;
 }
 
 .forgot-password {
@@ -216,6 +218,77 @@ h1 {
     font-weight: bold;
 }
 
+.onet-logo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.onet-logo img {
+    height: 70px;
+}
+
+.heading-onet {
+    text-align: center;
+    font-size: 0.95rem;
+    font-weight: bold;  /* wytłuszczenie */
+    color: black;       /* czarny kolor */
+    margin: 0;
+}
+
+.subheading {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.form-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 4px;
+}
+
+.form-header label {
+    font-size: 0.85rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.forgot-password {
+    font-size: 0.75rem;
+    color: gray;
+    cursor: pointer;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.divider-text {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 0.8rem;
+    color: gray;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.divider-text {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 0.8rem;
+    color: gray;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Kreski po bokach */
 .divider-text::before,
 .divider-text::after {
     content: "";
@@ -224,59 +297,118 @@ h1 {
     margin: 0 10px;
 }
 
+.gmail {
+    width: 1000px;
+    padding: 40px 40px 48px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 18px rgb(60 64 67 / 0.3);
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto', Arial, sans-serif;
+    margin-bottom: 25px;
+}
+
 .gmail h2 {
-    color: #4285f4;
-    font-weight: bold;
+    font-weight: 400;
+    font-size: 1.625rem; /* 26px */
+    color: #202124;
+    margin-bottom: 24px;
+}
+
+.gmail label {
+    font-size: 0.875rem; /* 14px */
+    font-weight: 500;
+    color: #3c4043;
+    margin-bottom: 8px;
+    display: block;
+}
+.gmail .form-group {
+    display: block !important;
 }
 
 .gmail input {
-    padding: 10px;
-    margin: 8px 0;
-    border: 1px solid #ccc;
-    border-radius: 6px;
+    width: 400px !important;
+    margin-left: auto !important;
+    display: block !important;
+}
+.gmail input:focus {
+    border-color: #1a73e8;
+    outline: none;
+    box-shadow: 0 0 0 1px #1a73e8;
 }
 
-.gmail .opcje {
-    margin-top: 10px;
-    font-size: 0.9rem;
-    color: gray;
+.gmail .opcje.clickable {
+    font-weight: 500;
+    font-size: 0.875rem;
+    color: #1a73e8;
+    margin-bottom: 32px;
     cursor: pointer;
+    text-align: right;
+    user-select: none;
 }
 
 .gmail .opcje.clickable:hover {
     text-decoration: underline;
 }
 
+
 .gmail button {
-    font-weight: bold;
-    cursor: pointer;
-    border-radius: 6px;
-    padding: 10px;
-    margin-top: 12px;
-    transition: background-color 0.3s ease;
+    align-self: flex-end;
+    min-width: 88px;
+    padding: 10px 24px;
+    font-size: 1rem;
+    font-weight: 500;
     border: none;
-    background-color: #4285f4;
+    border-radius: 4px;
+    background-color: #1a73e8;
     color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
 }
 
 .gmail button:hover {
-    background-color: #3066d1;
+    background-color: #1669c1;
 }
 
 .gmail .create-account {
-    margin-top: 10px;
-    background-color: transparent;
-    color: #4285f4;
-    border: 1.5px solid rgba(66, 133, 244, 0.6);
-    border-radius: 20px;
-    padding: 8px 16px;
-    font-weight: 600;
+    margin-top: 16px;
+    font-weight: 500;
+    font-size: 0.875rem;
+    color: #1a73e8;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    user-select: none;
+    align-self: center;
+    padding: 0;
+}
+.gmail input.gmail-input-narrow {
+    width: 300px;     /* szerokość pola */
+    display: block;   /* żeby margin zadziałał */
+    margin-left: auto; /* odsuń od lewej, wyrównaj do prawej */
 }
 
 .gmail .create-account:hover {
-    background-color: rgba(66, 133, 244, 0.1);
+    text-decoration: underline;
+}
+.gmail .opcje.clickable button.create-account {
+    background: none;
+    border: none;
+    color: #1a73e8;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0;
+    margin-left: 4px;
+    text-decoration: underline;
+    user-select: none;
 }
 
+.gmail .opcje.clickable button.create-account:hover {
+    color: #1669c1;
+}
 
 .clickable {
     cursor: pointer;
@@ -296,3 +428,247 @@ footer a {
     text-decoration: none;
     margin: 0 4px;
 }
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    color: #333;
+    font-weight: 500;
+}
+
+.full-width {
+    width: 100%;
+}
+.login-box.wp {
+    max-width: 350px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+}
+
+.wp-header {
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 1rem;
+}
+
+.wp-logo {
+    width: 300px;
+    height: auto;
+}
+
+
+.wp-heading {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    color:black !important;
+}
+
+.form-group {
+    display: flex !important;
+    justify-content: flex-end !important;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.password-group {
+    position: relative;
+}
+
+.password-group input {
+    width: 100%;
+    padding-right: 90px; /* zostaw więcej miejsca na przycisk */
+    box-sizing: border-box;
+}
+
+/* Pokaż hasło - przezroczysty przycisk z czarnym tekstem */
+.show-password {
+    position: absolute;
+    right: 10px;
+    top: 35%; /* lekko wyżej */
+    transform: translateY(-50%);
+    background: transparent !important; /* przezroczyste tło */
+    border: none;
+    color: black !important; /* czarny tekst */
+    font-weight: 600;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+    user-select: none;
+}
+
+.show-password:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Przycisk "Zaloguj się" - niebieskie tło, czarne napisy */
+.login-button {
+    width: 100%;
+    padding: 12px;
+    background-color: blue !important; /* intensywny niebieski */
+    color: white !important; /* czarne napisy */
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 0.5rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #0000cc; /* ciemniejszy niebieski na hover */
+}
+
+/* Nagłówek "Zaloguj się" na czarno */
+.wp-heading {
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    color: black; /* czarny tekst */
+}
+
+.forgot-password {
+    text-align: center;
+    color: black;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.divider {
+    margin: 1.5rem 0 1rem;
+    font-size: 0.85rem;
+    color: #999;
+    position: relative;
+}
+divider-text {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+    font-size: 0.8rem;
+    color: gray;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.divider-text::before,
+.divider-text::after {
+    content: "";
+    flex-grow: 1;
+    border-bottom: 1px solid #ccc;
+    margin: 0 10px;
+    height: 1px;
+}
+
+.divider-text > span {
+    background-color: transparent; /* takie samo tło jak body */
+    padding: 0 8px;
+    font-size: 0.7rem;
+    position: relative;
+    z-index: 1;
+    color: gray;
+}
+
+
+
+.social-login {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.social {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f9f9f9;
+}
+
+.create-account-link {
+    color: #1a1aff;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+.floating-label {
+    position: relative;
+    margin-bottom: 1.5rem;
+    width: 300px; /* szerokość inputa */
+}
+
+.floating-input {
+    width: 100%;
+    padding: 14px 12px 14px 12px;
+    font-size: 1rem;
+    border: 2px solid #1a73e8; /* błękitne obramowanie */
+    border-radius: 6px;
+    background: transparent;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.floating-input::placeholder {
+    color: transparent; /* ukrywa placeholder, bo label go zastępuje */
+}
+
+.floating-label label {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    transform: translateY(-50%);
+    background: white; /* tło label, żeby obramowanie nie przebiegało pod nim */
+    padding: 0 6px;
+    color: #1a73e8; /* błękitny kolor tekstu */
+    font-size: 0.75rem; /* mały tekst */
+    pointer-events: none; /* kliknięcie idzie do inputa */
+    transition: all 0.2s ease-out;
+}
+
+/* Kiedy input jest focus Alub ma wartość, label idzie do góry */
+.floating-input:focus + label,
+.floating-input:not(:placeholder-shown) + label {
+    top: -8px;
+    font-size: 0.65rem;
+    color: #1a73e8;
+    font-weight: 600;
+}
+
+
+
+
+
+
+
